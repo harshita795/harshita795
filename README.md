@@ -38,7 +38,7 @@ Python (learning) · JavaScript · Node.js · Express.js · REST APIs · Git · 
 
 - 🐍 Python and backend fundamentals
 - 🔌 REST API development
-- 🗄️ Database design and SQL (learning)
+- 🗄️ Database design and SQL
 
 ---
 
