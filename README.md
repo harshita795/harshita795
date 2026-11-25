@@ -10,6 +10,7 @@ I build and maintain API integrations between HR systems like Workday and ATS pl
 - Learning Python, Linux, Git, OOP, and functional programming on Boot.dev
 - Looking for integration, implementation, and junior backend roles (remote or India)
 - Reach me at [Email](mailto:yadavharshita261303@gmail.com)
+- [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-2ea44f?style=flat)](https://harshitayadav.vercel.app)
 
 ## Connect With Me
 
