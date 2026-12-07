@@ -19,9 +19,9 @@ I build and maintain API integrations between HR systems like Workday and ATS pl
 
 ## Languages & Tools
 
-Python · JavaScript · Node.js · Express.js · REST APIs · Git · Linux (basics)
+Python · FastAPI · JavaScript · Node.js · Express.js · REST APIs · Git · Linux (basics)
 
-[![My Skills](https://skillicons.dev/icons?i=python,linux,nodejs,js,express,git,github)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,fastapi,linux,nodejs,js,express,git,github)](https://skillicons.dev)
 
 ## Boot.dev courses and projects
 
